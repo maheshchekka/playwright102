@@ -1,0 +1,65 @@
+version: 0.1
+
+# -------------------- Runtime --------------------
+runson: linux
+concurrency: 2
+autosplit: false   # ✅ avoid duplicate execution
+
+# -------------------- Matrix (Parallel OS) --------------------
+matrix:
+  os: ["Windows 10", "Linux"]
+  browser: ["chrome"]
+
+# -------------------- Pre Steps --------------------
+pre:
+  - npm install
+  - npx playwright install --with-deps
+
+# -------------------- Dependency Caching --------------------
+cache:
+  key: npm-cache
+  paths:
+    - node_modules
+
+# -------------------- Test Discovery --------------------
+testDiscovery:
+  type: raw
+  mode: dynamic
+  command: "npx playwright test --list"
+
+# -------------------- Test Execution --------------------
+testRunnerCommand: "npx playwright test"
+
+# -------------------- Environment Variables --------------------
+env:
+  LT_USERNAME: ${{ secrets.LT_USERNAME }}
+  LT_ACCESS_KEY: ${{ secrets.LT_ACCESS_KEY }}
+  BASE_URL: https://www.testmuai.com/selenium-playground/
+  BUILD_NAME: Playwright102
+
+# -------------------- Secrets Management --------------------
+secrets:
+  - name: LT_USERNAME
+    value: "your_username"
+  - name: LT_ACCESS_KEY
+    value: "your_access_key"
+
+# -------------------- Artifacts Management --------------------
+artifacts:
+  upload:
+    - name: playwright-report
+      path:
+        - playwright-report/
+    - name: test-results
+      path:
+        - test-results/
+    - name: videos
+      path:
+        - videos/
+    - name: logs
+      path:
+        - "*.log"
+
+# -------------------- Post --------------------
+post:
+  - echo "Execution Completed"

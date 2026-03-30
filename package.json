@@ -1,0 +1,25 @@
+{
+  "name": "play-wright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "npx playwright test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@lambdatest/playwright-driver": "^1.0.7",
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.5.0"
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "dependencies": {
+    "playwright": "^1.58.2",
+    "playwright-core": "^1.58.2",
+    "undici-types": "^7.18.2"
+  }
+}

@@ -1,0 +1,19 @@
+version: 0.1
+
+runson: linux
+
+autosplit: true
+concurrency: 2
+matrix:
+  os: ["Windows 10", "Linux"]
+  browser: ["chrome"]
+pre:
+  - npm install
+  - npx playwright install
+
+testDiscovery:
+  type: raw
+  mode: dynamic
+  command: "npx playwright test --list"
+
+testRunnerCommand: "npx playwright test"

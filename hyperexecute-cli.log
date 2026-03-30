@@ -1,0 +1,394 @@
+{"level":"error","time":"2026-03-30T10:32:07.493+0530","caller":"globalconfigvalidator/setup.go:54","msg":"2026-03-30T10:32:07+05:30    error    \u001b[91mERR::NO::USER\u001b[0m     Unable to find LT username.    Unable to parse LT username. Use --user cli flag or LT_USERNAME environment variable"}
+{"level":"error","time":"2026-03-30T10:32:07.495+0530","caller":"cmd/bin.go:127","msg":"2026-03-30T10:32:07+05:30    error    \u001b[91mERR::NO::USER\u001b[0m     Unable to find LT username."}
+{"level":"debug","time":"2026-03-30T14:53:33.786+0530","caller":"cmd/bin.go:145","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-03-30T14:53:35.094+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.332} "}
+{"level":"info","time":"2026-03-30T14:53:35.095+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KMZ0WDQTYH8CPDT904C695AY \n"}
+{"level":"debug","time":"2026-03-30T14:53:38.597+0530","caller":"core/lifecycle.go:107","msg":"Setting environment"}
+{"level":"debug","time":"2026-03-30T14:53:38.601+0530","caller":"core/lifecycle.go:110","msg":"Parsing config"}
+{"level":"debug","time":"2026-03-30T14:53:38.601+0530","caller":"yamlconfigmanager/setup.go:747","msg":"Trying config: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T14:53:38.603+0530","caller":"yamlconfigmanager/setup.go:116","msg":"using hyperexecute config from : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/hyperexecute.yaml"}
+{"level":"error","time":"2026-03-30T14:53:38.610+0530","caller":"core/lifecycle.go:115","msg":"2026-03-30T14:53:32+05:30    error    \u001b[91mERR::PAR::HT_YAML\u001b[0m     Unable to parse C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/hyperexecute.yaml  error: yaml: unmarshal errors:\n  line 34: cannot unmarshal !!map into string\n  line 43: cannot unmarshal !!map into string"}
+{"level":"debug","time":"2026-03-30T14:53:38.610+0530","caller":"core/lifecycle.go:59","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-03-30T14:53:38.610+0530","caller":"core/lifecycle.go:60","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-03-30T14:53:38.610+0530","caller":"core/lifecycle.go:63","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-03-30T14:53:38.610+0530","caller":"cmd/bin.go:400","msg":"Exiting application due to error \u001b[91mERR::PAR::HT_YAML\u001b[0m     Unable to parse C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/hyperexecute.yaml  error: yaml: unmarshal errors:\n  line 34: cannot unmarshal !!map into string\n  line 43: cannot unmarshal !!map into string"}
+{"level":"debug","time":"2026-03-30T14:53:38.610+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-03-30T14:55:12.946+0530","caller":"cmd/bin.go:145","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-03-30T14:55:13.720+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.332} "}
+{"level":"info","time":"2026-03-30T14:55:13.720+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KMZ0ZF4PAXN87S98ZX7W70H5 \n"}
+{"level":"debug","time":"2026-03-30T14:55:17.440+0530","caller":"core/lifecycle.go:107","msg":"Setting environment"}
+{"level":"debug","time":"2026-03-30T14:55:17.441+0530","caller":"core/lifecycle.go:110","msg":"Parsing config"}
+{"level":"debug","time":"2026-03-30T14:55:17.441+0530","caller":"yamlconfigmanager/setup.go:747","msg":"Trying config: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T14:55:17.441+0530","caller":"yamlconfigmanager/setup.go:116","msg":"using hyperexecute config from : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T14:55:18.822+0530","caller":"yamlconfigmanager/setup.go:2141","msg":"Autodetecting test type in files of path : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright"}
+{"level":"debug","time":"2026-03-30T14:55:18.823+0530","caller":"yamlconfigmanager/setup.go:2183","msg":"File in which test type is detected - C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/package.json"}
+{"level":"debug","time":"2026-03-30T14:55:18.823+0530","caller":"yamlconfigmanager/setup.go:2184","msg":"Pre command in which test type is detected - npx playwright install"}
+{"level":"debug","time":"2026-03-30T14:55:18.823+0530","caller":"yamlconfigmanager/setup.go:514","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-03-30T14:55:18.823+0530","caller":"yamlconfigmanager/setup.go:546","msg":"Tunnel: false"}
+{"level":"info","time":"2026-03-30T14:55:18.823+0530","caller":"models/HypertestYamlConfig.go:958","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-03-30T14:55:18.823+0530","caller":"models/HypertestYamlConfig.go:759","msg":"Mode:    \u001b[36mautosplit\u001b[0m"}
+{"level":"info","time":"2026-03-30T14:55:18.825+0530","caller":"models/HypertestYamlConfig.go:819","msg":"Runson:    \u001b[36mlinux\u001b[0m"}
+{"level":"info","time":"2026-03-30T14:55:18.825+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Concurrency:    \u001b[36m2\u001b[0m"}
+{"level":"info","time":"2026-03-30T14:55:18.826+0530","caller":"models/HypertestYamlConfig.go:891","msg":"Report:    \u001b[36mdisabled\u001b[0m"}
+{"level":"info","time":"2026-03-30T14:55:18.826+0530","caller":"models/HypertestYamlConfig.go:971","msg":""}
+{"level":"debug","time":"2026-03-30T14:55:18.827+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T14:55:18.827+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"info","time":"2026-03-30T14:55:25.399+0530","caller":"core/lifecycle.go:448","msg":"\u001b[102m\u001b[1m\u001b[30mYou've consumed 0.00 % of your limit. Free trial mins left - 300.00\u001b[0m\u001b[22m\u001b[0m"}
+{"level":"debug","time":"2026-03-30T14:55:25.399+0530","caller":"core/lifecycle.go:527","msg":"Job ID: 04d96466-872a-4856-a52b-c2e25cfbb1d0"}
+{"level":"debug","time":"2026-03-30T14:55:25.399+0530","caller":"core/lifecycle.go:530","msg":"User - mah43esh, triggered job with ID 04d96466-872a-4856-a52b-c2e25cfbb1d0 from CLI"}
+{"level":"debug","time":"2026-03-30T14:55:25.400+0530","caller":"core/lifecycle.go:533","msg":"User has provided playwright as test type for the job with ID 04d96466-872a-4856-a52b-c2e25cfbb1d0"}
+{"level":"debug","time":"2026-03-30T14:55:25.400+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-03-30T14:55:25.400+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-03-30T14:55:25.403+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-03-30T14:55:25.403+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright"}
+{"level":"debug","time":"2026-03-30T14:55:25.728+0530","caller":"core/lifecycle.go:684","msg":"Zip file size: 214.29 kB"}
+{"level":"debug","time":"2026-03-30T14:55:25.728+0530","caller":"core/lifecycle.go:694","msg":"Archive location: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-04d96466-872a-4856-a52b-c2e25cfbb1d0.zip\n"}
+{"level":"debug","time":"2026-03-30T14:55:25.746+0530","caller":"storage/azure.go:60","msg":"Payload size: 214.29 kB, source path C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-04d96466-872a-4856-a52b-c2e25cfbb1d0.zip"}
+{"level":"debug","time":"2026-03-30T14:55:25.747+0530","caller":"utils/azcopy.go:143","msg":"Downloading dependency binary ..................."}
+{"level":"debug","time":"2026-03-30T14:55:26.600+0530","caller":"utils/azcopy.go:100","msg":"Downloading dependency to upload files"}
+{"level":"debug","time":"2026-03-30T14:55:26.775+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"info","time":"2026-03-30T14:55:46.044+0530","caller":"utils/azcopy.go:118","msg":"✔ Dependency binary downloaded successfully"}
+{"level":"debug","time":"2026-03-30T14:55:46.044+0530","caller":"utils/azcopy.go:194","msg":"returning from fallback"}
+{"level":"debug","time":"2026-03-30T14:55:50.331+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.8568\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total,                              \nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-03-30T14:55:50.331+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-04d96466-872a-4856-a52b-c2e25cfbb1d0.zip upload completed in 24.6026088s"}
+{"level":"debug","time":"2026-03-30T14:55:50.332+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-03-30T14:55:50.332+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-03-30T14:55:50.333+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T14:55:50.344+0530","caller":"storage/azure.go:60","msg":"Payload size: 3.59 kB, source path C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T14:55:52.606+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0144\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-03-30T14:55:52.606+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\.updatedhyperexecute.yaml upload completed in 2.2732128s"}
+{"level":"debug","time":"2026-03-30T14:55:52.606+0530","caller":"core/lifecycle.go:721","msg":"Successfully deleted code archive: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-04d96466-872a-4856-a52b-c2e25cfbb1d0.zip\n"}
+{"level":"debug","time":"2026-03-30T14:55:52.620+0530","caller":"storage/azure.go:60","msg":"Payload size: 240 B, source path C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\mask-04d96466-872a-4856-a52b-c2e25cfbb1d0.yaml"}
+{"level":"debug","time":"2026-03-30T14:55:54.906+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.001\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-03-30T14:55:54.906+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\mask-04d96466-872a-4856-a52b-c2e25cfbb1d0.yaml upload completed in 2.2983918s"}
+{"level":"debug","time":"2026-03-30T14:55:55.400+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 04d96466-872a-4856-a52b-c2e25cfbb1d0. Fetching from APIs"}
+{"level":"info","time":"2026-03-30T14:55:56.372+0530","caller":"jobmanager/sse_setup.go:86","msg":"\nJob 04d96466-872a-4856-a52b-c2e25cfbb1d0 has INITIATED"}
+{"level":"info","time":"2026-03-30T14:55:56.373+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=04d96466-872a-4856-a52b-c2e25cfbb1d0\n"}
+{"level":"debug","time":"2026-03-30T14:55:57.362+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPL-2906935-1774862754839127031RGA"}
+{"level":"debug","time":"2026-03-30T14:55:57.362+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPL-2906935-1774862754839127031RGA"}
+{"level":"debug","time":"2026-03-30T14:55:57.362+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPL-2906935-1774862754846336552LTU"}
+{"level":"debug","time":"2026-03-30T14:55:57.362+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPL-2906935-1774862754846336552LTU"}
+{"level":"debug","time":"2026-03-30T14:56:27.362+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 04d96466-872a-4856-a52b-c2e25cfbb1d0. Fetching from APIs"}
+{"level":"debug","time":"2026-03-30T14:56:59.611+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 04d96466-872a-4856-a52b-c2e25cfbb1d0. Fetching from APIs"}
+{"level":"info","time":"2026-03-30T14:57:32.778+0530","caller":"terminal/terminal.go:187","msg":"✔ [2]  pre (21s)\n"}
+{"level":"info","time":"2026-03-30T14:57:34.649+0530","caller":"terminal/terminal.go:187","msg":"✔ [2]  discovery (2s)\n"}
+{"level":"info","time":"2026-03-30T14:57:37.505+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  pre (25s)\n"}
+{"level":"info","time":"2026-03-30T14:57:39.471+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  discovery (2s)\n"}
+{"level":"debug","time":"2026-03-30T14:58:10.874+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 04d96466-872a-4856-a52b-c2e25cfbb1d0. Fetching from APIs"}
+{"level":"debug","time":"2026-03-30T14:58:42.808+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 04d96466-872a-4856-a52b-c2e25cfbb1d0. Fetching from APIs"}
+{"level":"debug","time":"2026-03-30T14:59:14.806+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 04d96466-872a-4856-a52b-c2e25cfbb1d0. Fetching from APIs"}
+{"level":"info","time":"2026-03-30T14:59:40.066+0530","caller":"terminal/terminal.go:187","msg":"x [2]  [chromium] › tests/draganddrop.test.ts:16:5 › Test Scenario 2 - Drag & Drop Slider (2m5s)\n"}
+{"level":"info","time":"2026-03-30T14:59:45.082+0530","caller":"terminal/terminal.go:187","msg":"x [1]  Listing tests: (2m5s)\n"}
+{"level":"debug","time":"2026-03-30T15:00:15.082+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 04d96466-872a-4856-a52b-c2e25cfbb1d0. Fetching from APIs"}
+{"level":"debug","time":"2026-03-30T15:00:47.080+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 04d96466-872a-4856-a52b-c2e25cfbb1d0. Fetching from APIs"}
+{"level":"debug","time":"2026-03-30T15:01:19.095+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 04d96466-872a-4856-a52b-c2e25cfbb1d0. Fetching from APIs"}
+{"level":"info","time":"2026-03-30T15:01:44.226+0530","caller":"terminal/terminal.go:187","msg":"x [2]  [chromium] › tests/simpleform.test.ts:17:5 › Test Scenario 1 - Simple Form Demo (2m5s)\n"}
+{"level":"info","time":"2026-03-30T15:01:49.584+0530","caller":"terminal/terminal.go:187","msg":"x [1]  [chromium] › tests/inputformsubmit.test.ts:16:5 › Test Scenario 3 - Input Form Submit (2m5s)\n"}
+{"level":"debug","time":"2026-03-30T15:02:19.584+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 04d96466-872a-4856-a52b-c2e25cfbb1d0. Fetching from APIs"}
+{"level":"debug","time":"2026-03-30T15:02:54.742+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 04d96466-872a-4856-a52b-c2e25cfbb1d0. Fetching from APIs"}
+{"level":"debug","time":"2026-03-30T15:03:28.176+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 04d96466-872a-4856-a52b-c2e25cfbb1d0. Fetching from APIs"}
+{"level":"info","time":"2026-03-30T15:03:53.757+0530","caller":"terminal/terminal.go:187","msg":"x [1]  Total: 3 tests in 3 files (2m4s)\n"}
+{"level":"debug","time":"2026-03-30T15:03:57.173+0530","caller":"jobmanager/sse_setup.go:134","msg":"\n\nJob status"}
+{"level":"info","time":"2026-03-30T15:03:57.173+0530","caller":"core/lifecycle.go:811","msg":"taskId:HYPL-2906935-1774862754839127031RGA has failed with remark: Job failed as encountered a Test level failure\n"}
+{"level":"info","time":"2026-03-30T15:03:57.174+0530","caller":"core/lifecycle.go:811","msg":"taskId:HYPL-2906935-1774862754846336552LTU has failed with remark: Job failed as encountered a Test level failure\n"}
+{"level":"info","time":"2026-03-30T15:03:58.542+0530","caller":"jobmanager/JobSummaryManager.go:54","msg":"\n FAILED \n"}
+{"level":"info","time":"2026-03-30T15:03:58.542+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Test Execution Time:                  6m18s"}
+{"level":"info","time":"2026-03-30T15:03:58.543+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Job Duration Time:                    6m42s"}
+{"level":"info","time":"2026-03-30T15:03:58.543+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Tasks:                          2"}
+{"level":"info","time":"2026-03-30T15:03:58.543+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Cumulative Time Consumed:             11m15s"}
+{"level":"info","time":"2026-03-30T15:03:58.543+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Stages:                         9"}
+{"level":"info","time":"2026-03-30T15:03:58.543+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass discovery stage percentage:      100.00%"}
+{"level":"info","time":"2026-03-30T15:03:58.543+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed discovery stage percentage:    0.00%"}
+{"level":"info","time":"2026-03-30T15:03:58.543+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass pre stage percentage:            100.00%"}
+{"level":"info","time":"2026-03-30T15:03:58.543+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed pre stage percentage:          0.00%"}
+{"level":"info","time":"2026-03-30T15:03:58.543+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass test stage percentage:           0.00%"}
+{"level":"info","time":"2026-03-30T15:03:58.543+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed test stage percentage:         100.00%"}
+{"level":"info","time":"2026-03-30T15:03:58.544+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass post stage percentage:           0.00%"}
+{"level":"info","time":"2026-03-30T15:03:58.544+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed post stage percentage:         0.00%"}
+{"level":"info","time":"2026-03-30T15:03:58.544+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed Tasks:                         2"}
+{"level":"info","time":"2026-03-30T15:03:58.544+0530","caller":"jobmanager/JobSummaryManager.go:58","msg":""}
+{"level":"debug","time":"2026-03-30T15:03:58.546+0530","caller":"core/lifecycle.go:924","msg":"Context canceled"}
+{"level":"info","time":"2026-03-30T15:03:58.546+0530","caller":"core/lifecycle.go:927","msg":"Stopping pipeline gracefully"}
+{"level":"error","time":"2026-03-30T15:03:58.547+0530","caller":"core/lifecycle.go:930","msg":"2026-03-30T14:55:11+05:30    error    Exiting with error: Failed tasks found."}
+{"level":"info","time":"2026-03-30T15:03:58.547+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=04d96466-872a-4856-a52b-c2e25cfbb1d0\n"}
+{"level":"debug","time":"2026-03-30T15:03:58.547+0530","caller":"core/lifecycle.go:59","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-03-30T15:03:58.548+0530","caller":"core/lifecycle.go:60","msg":"Waiting for the goroutines to exit"}
+{"level":"info","time":"2026-03-30T15:03:58.547+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-03-30T15:03:58.548+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"debug","time":"2026-03-30T15:03:58.548+0530","caller":"core/lifecycle.go:63","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-03-30T15:03:58.548+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-03-30T15:03:58.548+0530","caller":"cmd/bin.go:400","msg":"Exiting application due to error Failed tasks found."}
+{"level":"debug","time":"2026-03-30T15:14:53.393+0530","caller":"cmd/bin.go:145","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-03-30T15:14:54.313+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.332} "}
+{"level":"info","time":"2026-03-30T15:14:54.314+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KMZ23DPAWSQTEA56GE581A7A \n"}
+{"level":"debug","time":"2026-03-30T15:14:59.714+0530","caller":"core/lifecycle.go:107","msg":"Setting environment"}
+{"level":"debug","time":"2026-03-30T15:14:59.717+0530","caller":"core/lifecycle.go:110","msg":"Parsing config"}
+{"level":"debug","time":"2026-03-30T15:14:59.717+0530","caller":"yamlconfigmanager/setup.go:747","msg":"Trying config: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T15:14:59.718+0530","caller":"yamlconfigmanager/setup.go:116","msg":"using hyperexecute config from : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T15:15:00.991+0530","caller":"yamlconfigmanager/setup.go:2141","msg":"Autodetecting test type in files of path : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright"}
+{"level":"debug","time":"2026-03-30T15:15:00.991+0530","caller":"yamlconfigmanager/setup.go:2183","msg":"File in which test type is detected - C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/package.json"}
+{"level":"debug","time":"2026-03-30T15:15:00.991+0530","caller":"yamlconfigmanager/setup.go:2184","msg":"Pre command in which test type is detected - npx playwright install"}
+{"level":"debug","time":"2026-03-30T15:15:00.991+0530","caller":"yamlconfigmanager/setup.go:514","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-03-30T15:15:00.992+0530","caller":"yamlconfigmanager/setup.go:546","msg":"Tunnel: false"}
+{"level":"info","time":"2026-03-30T15:15:00.992+0530","caller":"models/HypertestYamlConfig.go:958","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-03-30T15:15:00.994+0530","caller":"models/HypertestYamlConfig.go:759","msg":"Mode:    \u001b[36mautosplit\u001b[0m"}
+{"level":"info","time":"2026-03-30T15:15:00.997+0530","caller":"models/HypertestYamlConfig.go:819","msg":"Runson:    \u001b[36mlinux\u001b[0m"}
+{"level":"info","time":"2026-03-30T15:15:00.997+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Concurrency:    \u001b[36m2\u001b[0m"}
+{"level":"info","time":"2026-03-30T15:15:00.997+0530","caller":"models/HypertestYamlConfig.go:891","msg":"Report:    \u001b[36mdisabled\u001b[0m"}
+{"level":"info","time":"2026-03-30T15:15:00.997+0530","caller":"models/HypertestYamlConfig.go:971","msg":""}
+{"level":"debug","time":"2026-03-30T15:15:00.997+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T15:15:01.001+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"info","time":"2026-03-30T15:15:05.168+0530","caller":"core/lifecycle.go:448","msg":"\u001b[102m\u001b[1m\u001b[30mYou've consumed 3.67 % of your limit. Free trial mins left - 289.00\u001b[0m\u001b[22m\u001b[0m"}
+{"level":"debug","time":"2026-03-30T15:15:05.168+0530","caller":"core/lifecycle.go:527","msg":"Job ID: f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4"}
+{"level":"debug","time":"2026-03-30T15:15:05.168+0530","caller":"core/lifecycle.go:530","msg":"User - mah43esh, triggered job with ID f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4 from CLI"}
+{"level":"debug","time":"2026-03-30T15:15:05.168+0530","caller":"core/lifecycle.go:533","msg":"User has provided playwright as test type for the job with ID f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4"}
+{"level":"debug","time":"2026-03-30T15:15:05.168+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-03-30T15:15:05.171+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-03-30T15:15:05.173+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-03-30T15:15:05.173+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright"}
+{"level":"debug","time":"2026-03-30T15:15:05.256+0530","caller":"core/lifecycle.go:684","msg":"Zip file size: 213.00 kB"}
+{"level":"debug","time":"2026-03-30T15:15:05.257+0530","caller":"core/lifecycle.go:694","msg":"Archive location: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4.zip\n"}
+{"level":"debug","time":"2026-03-30T15:15:05.307+0530","caller":"storage/azure.go:60","msg":"Payload size: 213.00 kB, source path C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4.zip"}
+{"level":"debug","time":"2026-03-30T15:15:08.024+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-03-30T15:15:09.950+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.6548\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.196\nTotal time taken to upload(min) :0.0668\n, stderr: "}
+{"level":"info","time":"2026-03-30T15:15:09.950+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4.zip upload completed in 4.6921778s"}
+{"level":"debug","time":"2026-03-30T15:15:09.952+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-03-30T15:15:09.953+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-03-30T15:15:09.955+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T15:15:09.994+0530","caller":"storage/azure.go:60","msg":"Payload size: 3.59 kB, source path C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T15:15:12.608+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0144\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-03-30T15:15:12.608+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\.updatedhyperexecute.yaml upload completed in 2.6536899s"}
+{"level":"debug","time":"2026-03-30T15:15:12.613+0530","caller":"core/lifecycle.go:721","msg":"Successfully deleted code archive: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4.zip\n"}
+{"level":"debug","time":"2026-03-30T15:15:12.618+0530","caller":"storage/azure.go:60","msg":"Payload size: 240 B, source path C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\mask-f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4.yaml"}
+{"level":"debug","time":"2026-03-30T15:15:15.145+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.001\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-03-30T15:15:15.145+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\mask-f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4.yaml upload completed in 2.5301342s"}
+{"level":"debug","time":"2026-03-30T15:15:17.573+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPL-2906935-1774863915035416166BIE"}
+{"level":"debug","time":"2026-03-30T15:15:17.573+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPL-2906935-1774863915035416166BIE"}
+{"level":"debug","time":"2026-03-30T15:15:17.573+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPL-2906935-1774863915039603699XUE"}
+{"level":"debug","time":"2026-03-30T15:15:17.573+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPL-2906935-1774863915039603699XUE"}
+{"level":"info","time":"2026-03-30T15:15:19.400+0530","caller":"jobmanager/sse_setup.go:84","msg":"\nJob f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4 has started RUNNING"}
+{"level":"info","time":"2026-03-30T15:15:19.400+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4\n"}
+{"level":"info","time":"2026-03-30T15:15:38.857+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  pre (20s)\n"}
+{"level":"info","time":"2026-03-30T15:15:39.501+0530","caller":"terminal/terminal.go:187","msg":"✔ [2]  pre (21s)\n"}
+{"level":"info","time":"2026-03-30T15:15:40.598+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  discovery (2s)\n"}
+{"level":"info","time":"2026-03-30T15:15:41.417+0530","caller":"terminal/terminal.go:187","msg":"✔ [2]  discovery (2s)\n"}
+{"level":"debug","time":"2026-03-30T15:16:12.440+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4. Fetching from APIs"}
+{"level":"info","time":"2026-03-30T15:16:30.978+0530","caller":"terminal/terminal.go:187","msg":"x [1]  Listing tests: (49s)\n"}
+{"level":"info","time":"2026-03-30T15:16:41.435+0530","caller":"terminal/terminal.go:187","msg":"x [2]  [Chromium (Windows)] › tests/draganddrop.test.ts:3:5 › Test Scenario 2 - Drag & Drop Slider (1m0s)\n"}
+{"level":"info","time":"2026-03-30T15:16:46.442+0530","caller":"terminal/terminal.go:187","msg":"x [1]  [Chromium (Windows)] › tests/inputformsubmit.test.ts:3:5 › Test Scenario 3 - Input Form Submit (16s)\n"}
+{"level":"info","time":"2026-03-30T15:16:57.091+0530","caller":"terminal/terminal.go:187","msg":"x [2]  [Chromium (Windows)] › tests/simpleform.test.ts:3:5 › Test Scenario 1 - Simple Form Demo (16s)\n"}
+{"level":"info","time":"2026-03-30T15:17:02.292+0530","caller":"terminal/terminal.go:187","msg":"x [1]  [WebKit (Linux)] › tests/draganddrop.test.ts:3:5 › Test Scenario 2 - Drag & Drop Slider (16s)\n"}
+{"level":"info","time":"2026-03-30T15:17:12.758+0530","caller":"terminal/terminal.go:187","msg":"x [2]  [WebKit (Linux)] › tests/inputformsubmit.test.ts:3:5 › Test Scenario 3 - Input Form Submit (16s)\n"}
+{"level":"info","time":"2026-03-30T15:17:17.420+0530","caller":"terminal/terminal.go:187","msg":"x [1]  [WebKit (Linux)] › tests/simpleform.test.ts:3:5 › Test Scenario 1 - Simple Form Demo (16s)\n"}
+{"level":"info","time":"2026-03-30T15:17:28.426+0530","caller":"terminal/terminal.go:187","msg":"x [2]  Total: 6 tests in 3 files (16s)\n"}
+{"level":"debug","time":"2026-03-30T15:17:30.677+0530","caller":"jobmanager/sse_setup.go:134","msg":"\n\nJob status"}
+{"level":"info","time":"2026-03-30T15:17:30.677+0530","caller":"core/lifecycle.go:811","msg":"taskId:HYPL-2906935-1774863915035416166BIE has failed with remark: Job failed as encountered a Test level failure\n"}
+{"level":"info","time":"2026-03-30T15:17:30.678+0530","caller":"core/lifecycle.go:811","msg":"taskId:HYPL-2906935-1774863915039603699XUE has failed with remark: Job failed as encountered a Test level failure\n"}
+{"level":"info","time":"2026-03-30T15:17:31.804+0530","caller":"jobmanager/JobSummaryManager.go:54","msg":"\n FAILED \n"}
+{"level":"info","time":"2026-03-30T15:17:31.806+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Test Execution Time:                  1m46s"}
+{"level":"info","time":"2026-03-30T15:17:31.808+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Job Duration Time:                    2m11s"}
+{"level":"info","time":"2026-03-30T15:17:31.808+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Tasks:                          2"}
+{"level":"info","time":"2026-03-30T15:17:31.809+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Cumulative Time Consumed:             4m11s"}
+{"level":"info","time":"2026-03-30T15:17:31.809+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Stages:                         12"}
+{"level":"info","time":"2026-03-30T15:17:31.809+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass discovery stage percentage:      100.00%"}
+{"level":"info","time":"2026-03-30T15:17:31.810+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed discovery stage percentage:    0.00%"}
+{"level":"info","time":"2026-03-30T15:17:31.810+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass pre stage percentage:            100.00%"}
+{"level":"info","time":"2026-03-30T15:17:31.810+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed pre stage percentage:          0.00%"}
+{"level":"info","time":"2026-03-30T15:17:31.811+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass test stage percentage:           0.00%"}
+{"level":"info","time":"2026-03-30T15:17:31.811+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed test stage percentage:         100.00%"}
+{"level":"info","time":"2026-03-30T15:17:31.812+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass post stage percentage:           0.00%"}
+{"level":"info","time":"2026-03-30T15:17:31.812+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed post stage percentage:         0.00%"}
+{"level":"info","time":"2026-03-30T15:17:31.813+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed Tasks:                         2"}
+{"level":"info","time":"2026-03-30T15:17:31.813+0530","caller":"jobmanager/JobSummaryManager.go:58","msg":""}
+{"level":"debug","time":"2026-03-30T15:17:31.816+0530","caller":"core/lifecycle.go:924","msg":"Context canceled"}
+{"level":"info","time":"2026-03-30T15:17:31.816+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-03-30T15:17:31.816+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-03-30T15:17:31.816+0530","caller":"core/lifecycle.go:927","msg":"Stopping pipeline gracefully"}
+{"level":"error","time":"2026-03-30T15:17:31.817+0530","caller":"core/lifecycle.go:930","msg":"2026-03-30T15:14:50+05:30    error    Exiting with error: Failed tasks found."}
+{"level":"info","time":"2026-03-30T15:17:31.817+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=f6ebcf0e-2466-4b38-b9c3-36e4ab5b0af4\n"}
+{"level":"debug","time":"2026-03-30T15:17:31.818+0530","caller":"core/lifecycle.go:59","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-03-30T15:17:31.818+0530","caller":"core/lifecycle.go:60","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-03-30T15:17:31.818+0530","caller":"core/lifecycle.go:63","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-03-30T15:17:31.818+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-03-30T15:17:31.818+0530","caller":"cmd/bin.go:400","msg":"Exiting application due to error Failed tasks found."}
+{"level":"debug","time":"2026-03-30T15:22:34.352+0530","caller":"cmd/bin.go:145","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-03-30T15:22:35.224+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.332} "}
+{"level":"info","time":"2026-03-30T15:22:35.224+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KMZ2HGT4VF0M5JR1RBN9E5A8 \n"}
+{"level":"debug","time":"2026-03-30T15:22:38.908+0530","caller":"core/lifecycle.go:107","msg":"Setting environment"}
+{"level":"debug","time":"2026-03-30T15:22:38.915+0530","caller":"core/lifecycle.go:110","msg":"Parsing config"}
+{"level":"debug","time":"2026-03-30T15:22:38.916+0530","caller":"yamlconfigmanager/setup.go:747","msg":"Trying config: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T15:22:38.917+0530","caller":"yamlconfigmanager/setup.go:116","msg":"using hyperexecute config from : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T15:22:40.232+0530","caller":"yamlconfigmanager/setup.go:2141","msg":"Autodetecting test type in files of path : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright"}
+{"level":"debug","time":"2026-03-30T15:22:40.233+0530","caller":"yamlconfigmanager/setup.go:2183","msg":"File in which test type is detected - C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/package.json"}
+{"level":"debug","time":"2026-03-30T15:22:40.233+0530","caller":"yamlconfigmanager/setup.go:2184","msg":"Pre command in which test type is detected - npx playwright install"}
+{"level":"debug","time":"2026-03-30T15:22:40.233+0530","caller":"yamlconfigmanager/setup.go:514","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-03-30T15:22:40.233+0530","caller":"yamlconfigmanager/setup.go:546","msg":"Tunnel: false"}
+{"level":"info","time":"2026-03-30T15:22:40.233+0530","caller":"models/HypertestYamlConfig.go:958","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-03-30T15:22:40.234+0530","caller":"models/HypertestYamlConfig.go:759","msg":"Mode:    \u001b[36mautosplit\u001b[0m"}
+{"level":"info","time":"2026-03-30T15:22:40.237+0530","caller":"models/HypertestYamlConfig.go:819","msg":"Runson:    \u001b[36mlinux\u001b[0m"}
+{"level":"info","time":"2026-03-30T15:22:40.237+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Concurrency:    \u001b[36m2\u001b[0m"}
+{"level":"info","time":"2026-03-30T15:22:40.237+0530","caller":"models/HypertestYamlConfig.go:891","msg":"Report:    \u001b[36mdisabled\u001b[0m"}
+{"level":"info","time":"2026-03-30T15:22:40.237+0530","caller":"models/HypertestYamlConfig.go:971","msg":""}
+{"level":"debug","time":"2026-03-30T15:22:40.238+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T15:22:40.238+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"info","time":"2026-03-30T15:22:44.182+0530","caller":"core/lifecycle.go:448","msg":"\u001b[102m\u001b[1m\u001b[30mYou've consumed 5.00 % of your limit. Free trial mins left - 285.00\u001b[0m\u001b[22m\u001b[0m"}
+{"level":"debug","time":"2026-03-30T15:22:44.190+0530","caller":"core/lifecycle.go:527","msg":"Job ID: 96fdfd04-4a0a-4a43-8ad9-489687c4cf2c"}
+{"level":"debug","time":"2026-03-30T15:22:44.190+0530","caller":"core/lifecycle.go:530","msg":"User - mah43esh, triggered job with ID 96fdfd04-4a0a-4a43-8ad9-489687c4cf2c from CLI"}
+{"level":"debug","time":"2026-03-30T15:22:44.190+0530","caller":"core/lifecycle.go:533","msg":"User has provided playwright as test type for the job with ID 96fdfd04-4a0a-4a43-8ad9-489687c4cf2c"}
+{"level":"debug","time":"2026-03-30T15:22:44.190+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-03-30T15:22:44.193+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-03-30T15:22:44.240+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-03-30T15:22:44.240+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright"}
+{"level":"debug","time":"2026-03-30T15:22:44.312+0530","caller":"core/lifecycle.go:684","msg":"Zip file size: 212.82 kB"}
+{"level":"debug","time":"2026-03-30T15:22:44.327+0530","caller":"core/lifecycle.go:694","msg":"Archive location: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-96fdfd04-4a0a-4a43-8ad9-489687c4cf2c.zip\n"}
+{"level":"debug","time":"2026-03-30T15:22:44.365+0530","caller":"storage/azure.go:60","msg":"Payload size: 212.82 kB, source path C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-96fdfd04-4a0a-4a43-8ad9-489687c4cf2c.zip"}
+{"level":"debug","time":"2026-03-30T15:22:48.158+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-03-30T15:22:49.114+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.7862\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0648\nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-03-30T15:22:49.115+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-96fdfd04-4a0a-4a43-8ad9-489687c4cf2c.zip upload completed in 4.7871778s"}
+{"level":"debug","time":"2026-03-30T15:22:49.117+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-03-30T15:22:49.117+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-03-30T15:22:49.119+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T15:22:49.150+0530","caller":"storage/azure.go:60","msg":"Payload size: 3.59 kB, source path C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T15:22:51.825+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0144\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-03-30T15:22:51.825+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\.updatedhyperexecute.yaml upload completed in 2.706293s"}
+{"level":"debug","time":"2026-03-30T15:22:51.830+0530","caller":"core/lifecycle.go:721","msg":"Successfully deleted code archive: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-96fdfd04-4a0a-4a43-8ad9-489687c4cf2c.zip\n"}
+{"level":"debug","time":"2026-03-30T15:22:51.834+0530","caller":"storage/azure.go:60","msg":"Payload size: 240 B, source path C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\mask-96fdfd04-4a0a-4a43-8ad9-489687c4cf2c.yaml"}
+{"level":"debug","time":"2026-03-30T15:22:54.344+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.001\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-03-30T15:22:54.344+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\mask-96fdfd04-4a0a-4a43-8ad9-489687c4cf2c.yaml upload completed in 2.5134777s"}
+{"level":"debug","time":"2026-03-30T15:22:58.358+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPL-2906935-1774864375800348166PJQ"}
+{"level":"debug","time":"2026-03-30T15:22:58.358+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPL-2906935-1774864375800348166PJQ"}
+{"level":"debug","time":"2026-03-30T15:22:58.358+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPL-2906935-1774864375806240899KQG"}
+{"level":"debug","time":"2026-03-30T15:22:58.358+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPL-2906935-1774864375806240899KQG"}
+{"level":"info","time":"2026-03-30T15:22:59.984+0530","caller":"jobmanager/sse_setup.go:84","msg":"\nJob 96fdfd04-4a0a-4a43-8ad9-489687c4cf2c has started RUNNING"}
+{"level":"info","time":"2026-03-30T15:22:59.985+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=96fdfd04-4a0a-4a43-8ad9-489687c4cf2c\n"}
+{"level":"info","time":"2026-03-30T15:23:18.870+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  pre (20s)\n"}
+{"level":"info","time":"2026-03-30T15:23:20.518+0530","caller":"terminal/terminal.go:187","msg":"✔ [2]  pre (22s)\n"}
+{"level":"info","time":"2026-03-30T15:23:20.710+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  discovery (2s)\n"}
+{"level":"info","time":"2026-03-30T15:23:22.233+0530","caller":"terminal/terminal.go:187","msg":"✔ [2]  discovery (2s)\n"}
+{"level":"debug","time":"2026-03-30T15:23:53.440+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 96fdfd04-4a0a-4a43-8ad9-489687c4cf2c. Fetching from APIs"}
+{"level":"debug","time":"2026-03-30T15:24:25.400+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 96fdfd04-4a0a-4a43-8ad9-489687c4cf2c. Fetching from APIs"}
+{"level":"info","time":"2026-03-30T15:24:34.904+0530","caller":"terminal/terminal.go:187","msg":"x [1]  Listing tests: (1m13s)\n"}
+{"level":"info","time":"2026-03-30T15:24:41.945+0530","caller":"terminal/terminal.go:187","msg":"x [2]  [Chromium (Windows)] › tests/draganddrop.test.ts:3:5 › Test Scenario 2 - Drag & Drop Slider (1m18s)\n"}
+{"level":"debug","time":"2026-03-30T15:25:11.944+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 96fdfd04-4a0a-4a43-8ad9-489687c4cf2c. Fetching from APIs"}
+{"level":"info","time":"2026-03-30T15:25:27.877+0530","caller":"terminal/terminal.go:187","msg":"x [1]  [Chromium (Windows)] › tests/inputformsubmit.test.ts:3:5 › Test Scenario 3 - Input Form Submit (53s)\n"}
+{"level":"info","time":"2026-03-30T15:25:34.265+0530","caller":"terminal/terminal.go:187","msg":"x [2]  [Chromium (Windows)] › tests/simpleform.test.ts:3:5 › Test Scenario 1 - Simple Form Demo (53s)\n"}
+{"level":"debug","time":"2026-03-30T15:26:04.361+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 96fdfd04-4a0a-4a43-8ad9-489687c4cf2c. Fetching from APIs"}
+{"level":"info","time":"2026-03-30T15:26:20.992+0530","caller":"terminal/terminal.go:187","msg":"x [1]  [WebKit (Linux)] › tests/draganddrop.test.ts:3:5 › Test Scenario 2 - Drag & Drop Slider (54s)\n"}
+{"level":"info","time":"2026-03-30T15:26:27.152+0530","caller":"terminal/terminal.go:187","msg":"x [2]  [WebKit (Linux)] › tests/inputformsubmit.test.ts:3:5 › Test Scenario 3 - Input Form Submit (54s)\n"}
+{"level":"debug","time":"2026-03-30T15:26:57.152+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 96fdfd04-4a0a-4a43-8ad9-489687c4cf2c. Fetching from APIs"}
+{"level":"info","time":"2026-03-30T15:27:13.179+0530","caller":"terminal/terminal.go:187","msg":"x [1]  [WebKit (Linux)] › tests/simpleform.test.ts:3:5 › Test Scenario 1 - Simple Form Demo (53s)\n"}
+{"level":"info","time":"2026-03-30T15:27:20.441+0530","caller":"terminal/terminal.go:187","msg":"x [2]  Total: 6 tests in 3 files (54s)\n"}
+{"level":"debug","time":"2026-03-30T15:27:22.755+0530","caller":"jobmanager/sse_setup.go:134","msg":"\n\nJob status"}
+{"level":"info","time":"2026-03-30T15:27:22.755+0530","caller":"core/lifecycle.go:811","msg":"taskId:HYPL-2906935-1774864375800348166PJQ has failed with remark: Job failed as encountered a Test level failure\n"}
+{"level":"info","time":"2026-03-30T15:27:22.756+0530","caller":"core/lifecycle.go:811","msg":"taskId:HYPL-2906935-1774864375806240899KQG has failed with remark: Job failed as encountered a Test level failure\n"}
+{"level":"info","time":"2026-03-30T15:27:23.704+0530","caller":"jobmanager/JobSummaryManager.go:54","msg":"\n FAILED \n"}
+{"level":"info","time":"2026-03-30T15:27:23.705+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Test Execution Time:                  3m59s"}
+{"level":"info","time":"2026-03-30T15:27:23.708+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Job Duration Time:                    4m22s"}
+{"level":"info","time":"2026-03-30T15:27:23.708+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Tasks:                          2"}
+{"level":"info","time":"2026-03-30T15:27:23.709+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Cumulative Time Consumed:             8m36s"}
+{"level":"info","time":"2026-03-30T15:27:23.709+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Stages:                         12"}
+{"level":"info","time":"2026-03-30T15:27:23.711+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass discovery stage percentage:      100.00%"}
+{"level":"info","time":"2026-03-30T15:27:23.711+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed discovery stage percentage:    0.00%"}
+{"level":"info","time":"2026-03-30T15:27:23.711+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass pre stage percentage:            100.00%"}
+{"level":"info","time":"2026-03-30T15:27:23.712+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed pre stage percentage:          0.00%"}
+{"level":"info","time":"2026-03-30T15:27:23.713+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass test stage percentage:           0.00%"}
+{"level":"info","time":"2026-03-30T15:27:23.713+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed test stage percentage:         100.00%"}
+{"level":"info","time":"2026-03-30T15:27:23.713+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass post stage percentage:           0.00%"}
+{"level":"info","time":"2026-03-30T15:27:23.713+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed post stage percentage:         0.00%"}
+{"level":"info","time":"2026-03-30T15:27:23.713+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed Tasks:                         2"}
+{"level":"info","time":"2026-03-30T15:27:23.713+0530","caller":"jobmanager/JobSummaryManager.go:58","msg":""}
+{"level":"debug","time":"2026-03-30T15:27:23.716+0530","caller":"core/lifecycle.go:924","msg":"Context canceled"}
+{"level":"info","time":"2026-03-30T15:27:23.716+0530","caller":"core/lifecycle.go:927","msg":"Stopping pipeline gracefully"}
+{"level":"error","time":"2026-03-30T15:27:23.716+0530","caller":"core/lifecycle.go:930","msg":"2026-03-30T15:22:32+05:30    error    Exiting with error: Failed tasks found."}
+{"level":"info","time":"2026-03-30T15:27:23.717+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=96fdfd04-4a0a-4a43-8ad9-489687c4cf2c\n"}
+{"level":"debug","time":"2026-03-30T15:27:23.717+0530","caller":"core/lifecycle.go:59","msg":"Quit requested from main goroutine...."}
+{"level":"info","time":"2026-03-30T15:27:23.716+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-03-30T15:27:23.718+0530","caller":"core/lifecycle.go:60","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-03-30T15:27:23.717+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"debug","time":"2026-03-30T15:27:23.719+0530","caller":"core/lifecycle.go:63","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-03-30T15:27:23.719+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}
+{"level":"debug","time":"2026-03-30T15:27:23.719+0530","caller":"cmd/bin.go:400","msg":"Exiting application due to error Failed tasks found."}
+{"level":"debug","time":"2026-03-30T18:26:39.891+0530","caller":"cmd/bin.go:145","msg":"cli os: windows, cli arch: amd64"}
+{"level":"debug","time":"2026-03-30T18:26:40.574+0530","caller":"cmd/bin.go:154","msg":"Upstream version details: {Name:cli Min:0.2.265 Max:0.2.332} "}
+{"level":"info","time":"2026-03-30T18:26:40.575+0530","caller":"cmd/bin.go:202","msg":"Generating TraceID for tracking request: 01KMZD2JYDEWW8JVV96VS7V9AP \n"}
+{"level":"debug","time":"2026-03-30T18:26:44.411+0530","caller":"core/lifecycle.go:107","msg":"Setting environment"}
+{"level":"debug","time":"2026-03-30T18:26:44.413+0530","caller":"core/lifecycle.go:110","msg":"Parsing config"}
+{"level":"debug","time":"2026-03-30T18:26:44.414+0530","caller":"yamlconfigmanager/setup.go:747","msg":"Trying config: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T18:26:44.415+0530","caller":"yamlconfigmanager/setup.go:116","msg":"using hyperexecute config from : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T18:26:45.190+0530","caller":"yamlconfigmanager/setup.go:2141","msg":"Autodetecting test type in files of path : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright"}
+{"level":"debug","time":"2026-03-30T18:26:45.191+0530","caller":"yamlconfigmanager/setup.go:2183","msg":"File in which test type is detected - C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright/package.json"}
+{"level":"debug","time":"2026-03-30T18:26:45.191+0530","caller":"yamlconfigmanager/setup.go:2184","msg":"Pre command in which test type is detected - npx playwright install --with-deps"}
+{"level":"debug","time":"2026-03-30T18:26:45.191+0530","caller":"yamlconfigmanager/setup.go:514","msg":"Automatic test type detected - playwright"}
+{"level":"debug","time":"2026-03-30T18:26:45.192+0530","caller":"yamlconfigmanager/setup.go:546","msg":"Tunnel: false"}
+{"level":"info","time":"2026-03-30T18:26:45.192+0530","caller":"models/HypertestYamlConfig.go:958","msg":"\n\u001b[4m\u001b[1m\u001b[97mExecution Plan\u001b[0m\u001b[22m\u001b[24m"}
+{"level":"info","time":"2026-03-30T18:26:45.195+0530","caller":"models/HypertestYamlConfig.go:761","msg":"Mode:    \u001b[36mmatrix\u001b[0m"}
+{"level":"info","time":"2026-03-30T18:26:45.196+0530","caller":"models/HypertestYamlConfig.go:819","msg":"Runson:    \u001b[36mlinux\u001b[0m"}
+{"level":"info","time":"2026-03-30T18:26:45.197+0530","caller":"models/HypertestYamlConfig.go:827","msg":"Concurrency:    \u001b[36m2\u001b[0m"}
+{"level":"info","time":"2026-03-30T18:26:45.197+0530","caller":"models/HypertestYamlConfig.go:891","msg":"Report:    \u001b[36mdisabled\u001b[0m"}
+{"level":"info","time":"2026-03-30T18:26:45.197+0530","caller":"models/HypertestYamlConfig.go:971","msg":""}
+{"level":"debug","time":"2026-03-30T18:26:45.197+0530","caller":"filevalidator/setup.go:49","msg":"Warning: Checking data.json file in current directory, no dataJsonPath found in .hyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T18:26:45.198+0530","caller":"filevalidator/setup.go:53","msg":"Warning: data.json file doesn't exist"}
+{"level":"info","time":"2026-03-30T18:26:49.598+0530","caller":"core/lifecycle.go:448","msg":"\u001b[102m\u001b[1m\u001b[30mYou've consumed 8.00 % of your limit. Free trial mins left - 276.00\u001b[0m\u001b[22m\u001b[0m"}
+{"level":"debug","time":"2026-03-30T18:26:49.598+0530","caller":"core/lifecycle.go:527","msg":"Job ID: 8e8949a0-ecc2-4faa-9abd-efd131ae8516"}
+{"level":"debug","time":"2026-03-30T18:26:49.598+0530","caller":"core/lifecycle.go:530","msg":"User - mah43esh, triggered job with ID 8e8949a0-ecc2-4faa-9abd-efd131ae8516 from CLI"}
+{"level":"debug","time":"2026-03-30T18:26:49.598+0530","caller":"core/lifecycle.go:533","msg":"User has provided playwright as test type for the job with ID 8e8949a0-ecc2-4faa-9abd-efd131ae8516"}
+{"level":"debug","time":"2026-03-30T18:26:49.598+0530","caller":"events/manager.go:97","msg":"Starting event manager"}
+{"level":"debug","time":"2026-03-30T18:26:49.599+0530","caller":"events/manager.go:99","msg":"SSE enabled, getting SSE connection"}
+{"level":"debug","time":"2026-03-30T18:26:49.600+0530","caller":"archivemanager/setup.go:339","msg":"digestMap: map[]"}
+{"level":"debug","time":"2026-03-30T18:26:49.600+0530","caller":"archivemanager/setup.go:345","msg":"Creating archive of target directory: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright"}
+{"level":"debug","time":"2026-03-30T18:26:49.649+0530","caller":"core/lifecycle.go:684","msg":"Zip file size: 218.34 kB"}
+{"level":"debug","time":"2026-03-30T18:26:49.650+0530","caller":"core/lifecycle.go:694","msg":"Archive location: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-8e8949a0-ecc2-4faa-9abd-efd131ae8516.zip\n"}
+{"level":"debug","time":"2026-03-30T18:26:49.669+0530","caller":"storage/azure.go:60","msg":"Payload size: 218.34 kB, source path C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-8e8949a0-ecc2-4faa-9abd-efd131ae8516.zip"}
+{"level":"debug","time":"2026-03-30T18:26:50.658+0530","caller":"events/manager.go:288","msg":"connection to hyperexecute server established successfully."}
+{"level":"debug","time":"2026-03-30T18:26:54.001+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r0.0 %, 0 Done, 0 Failed, 1 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.786\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0868\nTotal time taken to upload(min) :0.0667\n, stderr: "}
+{"level":"info","time":"2026-03-30T18:26:54.001+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-8e8949a0-ecc2-4faa-9abd-efd131ae8516.zip upload completed in 4.3504408s"}
+{"level":"debug","time":"2026-03-30T18:26:54.001+0530","caller":"receptionmanager/setup.go:274","msg":"number of entries in runtimes: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-03-30T18:26:54.001+0530","caller":"receptionmanager/setup.go:303","msg":"number of entries in partialreports: 0, switching to new yaml format"}
+{"level":"debug","time":"2026-03-30T18:26:54.002+0530","caller":"receptionmanager/setup.go:188","msg":"Uploading yaml : C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T18:26:54.017+0530","caller":"storage/azure.go:60","msg":"Payload size: 3.88 kB, source path C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\.updatedhyperexecute.yaml"}
+{"level":"debug","time":"2026-03-30T18:26:56.279+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0155\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-03-30T18:26:56.283+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\.updatedhyperexecute.yaml upload completed in 2.2807408s"}
+{"level":"debug","time":"2026-03-30T18:26:56.285+0530","caller":"core/lifecycle.go:721","msg":"Successfully deleted code archive: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\hyperexecute-code-8e8949a0-ecc2-4faa-9abd-efd131ae8516.zip\n"}
+{"level":"debug","time":"2026-03-30T18:26:56.303+0530","caller":"storage/azure.go:60","msg":"Payload size: 1.65 kB, source path C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\mask-8e8949a0-ecc2-4faa-9abd-efd131ae8516.yaml"}
+{"level":"debug","time":"2026-03-30T18:26:58.590+0530","caller":"storage/azure.go:84","msg":"Azcopy output: \n\r100.0 %, 1 Done, 0 Failed, 0 Pending, 0 Skipped, 1 Total, 2-sec Throughput (Mb/s): 0.0066\nTotal time taken to upload(min) :0.0333\n, stderr: "}
+{"level":"info","time":"2026-03-30T18:26:58.590+0530","caller":"storage/azure.go:123","msg":"File: C:\\Users\\Admin\\OneDrive\\Desktop\\Playwright\\mask-8e8949a0-ecc2-4faa-9abd-efd131ae8516.yaml upload completed in 2.304372s"}
+{"level":"debug","time":"2026-03-30T18:27:00.834+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPL-2906935-1774875418225777683YZQ"}
+{"level":"debug","time":"2026-03-30T18:27:00.834+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPL-2906935-1774875418225777683YZQ"}
+{"level":"debug","time":"2026-03-30T18:27:00.834+0530","caller":"jobmanager/sse_setup.go:192","msg":"Task id: HYPL-2906935-1774875418231029327UBK"}
+{"level":"debug","time":"2026-03-30T18:27:00.834+0530","caller":"jobmanager/sse_setup.go:193","msg":"Sending new task alert to stage manager for taskId: HYPL-2906935-1774875418231029327UBK"}
+{"level":"info","time":"2026-03-30T18:27:02.369+0530","caller":"jobmanager/sse_setup.go:84","msg":"\nJob 8e8949a0-ecc2-4faa-9abd-efd131ae8516 has started RUNNING"}
+{"level":"info","time":"2026-03-30T18:27:02.370+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=8e8949a0-ecc2-4faa-9abd-efd131ae8516\n"}
+{"level":"debug","time":"2026-03-30T18:27:32.576+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 8e8949a0-ecc2-4faa-9abd-efd131ae8516. Fetching from APIs"}
+{"level":"info","time":"2026-03-30T18:27:48.166+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  pre (47s)\n"}
+{"level":"info","time":"2026-03-30T18:27:49.448+0530","caller":"terminal/terminal.go:187","msg":"✔ [1]  post (1s)\n"}
+{"level":"debug","time":"2026-03-30T18:28:20.599+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 8e8949a0-ecc2-4faa-9abd-efd131ae8516. Fetching from APIs"}
+{"level":"debug","time":"2026-03-30T18:28:52.081+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 8e8949a0-ecc2-4faa-9abd-efd131ae8516. Fetching from APIs"}
+{"level":"debug","time":"2026-03-30T18:29:23.556+0530","caller":"events/manager.go:356","msg":"No new messages received from SSE for jobID: 8e8949a0-ecc2-4faa-9abd-efd131ae8516. Fetching from APIs"}
+{"level":"info","time":"2026-03-30T18:29:31.134+0530","caller":"terminal/terminal.go:187","msg":"✔ [2]  pre (2m30s)\n"}
+{"level":"info","time":"2026-03-30T18:29:32.293+0530","caller":"terminal/terminal.go:187","msg":"✔ [2]  post (1s)\n"}
+{"level":"debug","time":"2026-03-30T18:29:34.274+0530","caller":"jobmanager/sse_setup.go:134","msg":"\n\nJob status"}
+{"level":"info","time":"2026-03-30T18:29:35.089+0530","caller":"jobmanager/JobSummaryManager.go:54","msg":"\n COMPLETED \n"}
+{"level":"info","time":"2026-03-30T18:29:35.091+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Test Execution Time:                  0s"}
+{"level":"info","time":"2026-03-30T18:29:35.092+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Job Duration Time:                    2m31s"}
+{"level":"info","time":"2026-03-30T18:29:35.093+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Tasks:                          2"}
+{"level":"info","time":"2026-03-30T18:29:35.093+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Cumulative Time Consumed:             3m19s"}
+{"level":"info","time":"2026-03-30T18:29:35.093+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Total Stages:                         4"}
+{"level":"info","time":"2026-03-30T18:29:35.094+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass discovery stage percentage:      0.00%"}
+{"level":"info","time":"2026-03-30T18:29:35.094+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed discovery stage percentage:    0.00%"}
+{"level":"info","time":"2026-03-30T18:29:35.094+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass pre stage percentage:            100.00%"}
+{"level":"info","time":"2026-03-30T18:29:35.094+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed pre stage percentage:          0.00%"}
+{"level":"info","time":"2026-03-30T18:29:35.094+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass test stage percentage:           0.00%"}
+{"level":"info","time":"2026-03-30T18:29:35.095+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed test stage percentage:         0.00%"}
+{"level":"info","time":"2026-03-30T18:29:35.095+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Pass post stage percentage:           100.00%"}
+{"level":"info","time":"2026-03-30T18:29:35.095+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed post stage percentage:         0.00%"}
+{"level":"info","time":"2026-03-30T18:29:35.095+0530","caller":"jobmanager/JobSummaryManager.go:113","msg":"    Failed Tasks:                         0"}
+{"level":"info","time":"2026-03-30T18:29:35.095+0530","caller":"jobmanager/JobSummaryManager.go:58","msg":""}
+{"level":"debug","time":"2026-03-30T18:29:35.096+0530","caller":"core/lifecycle.go:924","msg":"Context canceled"}
+{"level":"info","time":"2026-03-30T18:29:35.096+0530","caller":"events/manager.go:338","msg":"context done and stopping SSE"}
+{"level":"debug","time":"2026-03-30T18:29:35.096+0530","caller":"events/manager.go:256","msg":"Stopping event manager"}
+{"level":"info","time":"2026-03-30T18:29:35.096+0530","caller":"core/lifecycle.go:927","msg":"Stopping pipeline gracefully"}
+{"level":"info","time":"2026-03-30T18:29:35.096+0530","caller":"jobmanager/manager.go:138","msg":"Job Link: https://hyperexecute.lambdatest.com/hyperexecute/task?jobId=8e8949a0-ecc2-4faa-9abd-efd131ae8516\n"}
+{"level":"debug","time":"2026-03-30T18:29:35.096+0530","caller":"core/lifecycle.go:59","msg":"Quit requested from main goroutine...."}
+{"level":"debug","time":"2026-03-30T18:29:35.096+0530","caller":"core/lifecycle.go:60","msg":"Waiting for the goroutines to exit"}
+{"level":"debug","time":"2026-03-30T18:29:35.096+0530","caller":"core/lifecycle.go:63","msg":"All lifecycle goroutines exited"}
+{"level":"debug","time":"2026-03-30T18:29:35.097+0530","caller":"cmd/bin.go:361","msg":"main: all goroutines have finished."}

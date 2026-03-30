@@ -1,0 +1,166 @@
+version: "0.1"
+user: mah43esh
+key: '********'
+matrix: {browser: [chrome], os: [Windows 10, Linux]}
+testSuites: []
+pre: [npm install, npx playwright install --with-deps]
+preDirectives:
+    commands: [npm install, npx playwright install --with-deps]
+    maxRetries: 0
+    shell: ""
+    workingDirectory: ""
+post: [echo "Execution Completed"]
+postDirectives:
+    commands: [echo "Execution Completed"]
+    shell: ""
+    workingDirectory: ""
+env:
+    BASE_URL: https://www.testmuai.com/selenium-playground/
+    BUILD_NAME: Playwright102
+    LT_ACCESS_KEY: ${{ secrets.LT_ACCESS_KEY }}
+    LT_USERNAME: ${{ secrets.LT_USERNAME }}
+runson: linux
+concurrency: 2
+testDiscovery:
+    command: npx playwright test --list
+    mode: dynamic
+    type: raw
+testRunnerCommand: npx playwright test
+tunnelOpts:
+    testsPerTunnel: 10
+jobID: 8e8949a0-ecc2-4faa-9abd-efd131ae8516
+codeDirectory: Playwright
+framework:
+    name: ""
+    flags: []
+    discoveryFlags: []
+    discoveryMode: ""
+    discoveryType: ""
+    runnerFlags: []
+    workingDirectory: ""
+    isTestNGXMLSuite: false
+    defaultReports: false
+    args:
+        appPath: ""
+        testSuitePath: ""
+        xcTestPlanPath: ""
+        shards:
+            mappings: []
+        filters:
+            attributes: []
+        devices: []
+        deviceSelectionStrategy: ""
+        appId: ""
+        testSuiteAppId: ""
+        xcTestPlanId: ""
+        skipXMLOnRun: false
+        skipInstall: false
+        disableReleaseDevice: false
+        platformName: ""
+        isRealMobile: null
+        avoidAppLaunch: false
+        queueTimeout: 0
+        uninstallPreviousBuild: false
+        language: ""
+        locale: ""
+        preservedDevice: false
+        fixedIP: ""
+        minorOsVersion: false
+        playwrightRD: false
+        mobileDC: null
+        skipUninstallPreviousBuild: false
+        isVirtualDevice: false
+        mitmProxy: false
+        localhost: false
+        networkHar: false
+        artifacts: false
+        otherApps: []
+        customData: {}
+        smartUI: null
+        darkMode: false
+        testRemarks: false
+        autoGrantPermissions: false
+        networkLogsOptions:
+            captureContent: false
+            excludeHosts: []
+            includeHosts: []
+        enableResultBundle: false
+        enableBluetooth: false
+    additional_args: null
+    licenseKey: ""
+    userdefinediscovery: false
+    toscaArgs: null
+    version: ""
+    downloadURL: ""
+    baseCommand: ""
+cypress: false
+betaFeature:
+    setPartiallyCompletedAsCompleted: false
+testType: playwright
+triggerSource: CLI
+combineTasksInMatrixMode: false
+captureScreenRecordingForScenarios: false
+maxRetriesPreSteps: 0
+triggerMode: false
+sourcePayload:
+    verifySSL: true
+collectLocalGitData: true
+dynamicAllocation: false
+appium: null
+platformConfig: null
+differentialUpload:
+    enabled: false
+    ttlHours: null
+    forcedDisabled: false
+project:
+    id: 01KMYZ2PJGWW5STYCVSKC3A93Q
+    name: LambdaTest Default Project
+    type: custom
+meta: {}
+alwaysRunPostSteps: false
+errorCategorizedOnFailureOnly: false
+testDiscoveryResultV3: []
+storageType: ""
+localHTTPProxy: ""
+regionConfig:
+    vm: []
+    storage:
+        region: ""
+        enabled: false
+        name: ""
+        platform: azure
+waitForArtefactsUpload: false
+unzipPayload: false
+projectpath: ""
+accessibilityJob: false
+globalPre:
+    mode: ""
+    commands: []
+    maxRetries: 0
+    shell: ""
+    workingDirectory: ""
+    completed: false
+    runson: ""
+    cache: false
+    yamlPath: null
+    type: ""
+    location: ""
+globalPost:
+    mode: ""
+    commands: []
+    shell: ""
+    workingDirectory: ""
+    completed: false
+    runson: ""
+    downloadArtifacts: false
+    email:
+        to: []
+        metaInfo: []
+        linkValidity: 0
+        templatePath: ""
+    disableEmail: false
+slackChannel: ""
+whiteLabelProductTag: ""
+sprofilePath: ""
+ltOptions: {}
+onpremEnv: ""
